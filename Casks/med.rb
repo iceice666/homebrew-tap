@@ -1,6 +1,6 @@
 cask "med" do
-  version "0.2.10"
-  sha256 "8189615147cad0c7bea466c0da0bddf4f180af62cf0a7a5010ca6abd85aceadf"
+  version "0.2.11"
+  sha256 "1a448ef53fe066319a742e11f9aed9744fd9d463ebe078cec38fc05fc2453c1b"
 
   url "https://github.com/iceice666/med/releases/download/v#{version}/med_#{version}_aarch64.app.zip"
   name "med"
